@@ -1,0 +1,89 @@
+/*HEADER*/
+h1,h4 {
+    color: white;
+    font-size: 15px;
+    font-family:"Montserrat", sans-serif;
+}
+h2,h3{ 
+    color: #152237;
+    font-size: 15px;
+    font-family:"Montserrat", sans-serif;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.barre-bleue{
+    width: 100%;
+    height: 80px;
+    background-color: #152237  
+}
+.ima {
+    width: 84px;
+    height: 31px;   
+}  
+input{
+    width: 477px;
+    height: 40px;
+    top: 20px;
+    left: 603px;
+    border: 1px, white;
+    background-color: #152237;
+    border-radius: 2px;
+}
+.Rechercher{
+    font-family: "Montserrat", sans-serif;
+    color: white;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.style1{
+width: 130px;
+height: 40px;
+top: 20px;
+left: 1300px;
+border-radius:  6px;
+background-color: white;
+}
+.style2{
+width: 130px;
+height: 40px;
+top: 20px;
+left: 1449px;
+border-radius: 6px;
+background: linear-gradient(#44DD8A,#15b7e2);
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+#header_buttons{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+/*BLOC IMAGE*/
+.hero{
+    width:100%;
+    height:450px;
+    top: 80px;
+    background: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%) , url(images/bg-header.png);
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h5{
+    font-family:"montserrat",sans-serif;
+    color: #152237;
+    font-size: 48px;
+    width: 1021px;
+}
+h6{
+    font-family: "montserrat",sans-serif;
+    color: black;
+    font-size: 20px;  
+}
